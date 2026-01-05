@@ -1,0 +1,10 @@
+name: nightcore
+main: su.nightexpress.nightcore.NightCore
+version: '2.7.4'
+description: Plugin core
+author: NightExpress
+api-version: 1.19
+load: STARTUP
+libraries:
+  - com.zaxxer:HikariCP:6.0.0
+  - it.unimi.dsi:fastutil-core:8.5.13
